@@ -1,0 +1,36 @@
+{
+  "name": "logtech-store",
+  "version": "1.0.0",
+  "description": "LOGTECH STORE - AI-powered Smart Ecommerce Marketplace Platform",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "mobile",
+    "ai"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces",
+    "dev:api": "npm --prefix backend run dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "preview": "cmd /c start /B npm --prefix backend run dev && cmd /c start /B npm --prefix frontend run dev",
+    "preview:open": "npm install --workspaces && node scripts/preview-open.js",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down",
+    "build": "npm run build --workspaces",
+    "start": "npm start --workspaces",
+    "test": "npm test --workspaces",
+    "install-all": "npm install --workspaces"
+  },
+  "keywords": [
+    "marketplace",
+    "ecommerce",
+    "ai",
+    "tanzania",
+    "realtime",
+    "chatbot",
+    "webrtc"
+  ],
+  "author": "LOGTECH STORE",
+  "license": "MIT"
+}
